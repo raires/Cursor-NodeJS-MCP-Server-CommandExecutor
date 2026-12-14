@@ -7,6 +7,9 @@
 
 A lightweight **Model Context Protocol (MCP) Server** for Cursor IDE that enables seamless command-line execution directly from AI conversations. Execute shell commands, run scripts, and interact with your system through natural language.
 
+> [!WARNING]
+> **Archived learning project (June 2025), not maintained.** This server runs any shell command the AI asks for, with `shell: true` and no allowlist, so whoever controls the prompt controls your machine. That includes text the AI reads from files or web pages (prompt injection). Do not connect it to a real environment. A safe version would expose a fixed list of commands, never spawn a shell, and confine the working directory.
+
 ## ✨ Features
 
 - 🔧 **Single-Purpose Tool**: Execute any shell command with arguments and custom working directory
